@@ -1,0 +1,983 @@
+id,tanggal,jam,latitude,longitude,kategori_aktivitas,aktivitas,kategori_umur,tingkat_kerumunan,fasilitas,cuaca,suhu_c,kelembapan_pct,ukuran_kelompok,gps_tidak_andal,cuaca_tidak_andal
+18,2026-12-08,10,-3.314251,114.592617,Bersantai,Bermain HP,Dewasa,1,Parkiran,Cerah,30.8,70,1,False,False
+19,2026-12-08,10,-3.314251,114.592617,Bersantai,Mengobrol,Dewasa,1,Gazebo,Cerah,30.8,70,2,False,False
+20,2026-12-08,10,-3.314251,114.592617,Bersantai,Mengobrol,Dewasa,1,Gazebo,Cerah,30.8,70,2,False,False
+21,2026-12-08,10,-3.314502,114.592693,Bersantai,Mengobrol,Dewasa,1,Tepi jalan raya,Cerah,30.8,70,3,False,False
+22,2026-12-08,10,-3.314549,114.592685,Bersantai,Mengobrol,Dewasa,1,Tepi jalan raya,Cerah,30.8,70,3,False,False
+23,2026-12-08,10,-3.314549,114.592685,Bersantai,Mengobrol,Dewasa,1,Tepi jalan raya,Cerah,30.8,70,3,False,False
+24,2026-12-08,10,-3.314594,114.592678,Bersantai,Mengobrol,Dewasa,1,Tepi jalan raya,Cerah,30.8,70,2,False,False
+25,2026-12-08,10,-3.314594,114.592678,Bersantai,Mengobrol,Dewasa,1,Tepi jalan raya,Cerah,30.8,70,2,False,False
+26,2026-12-08,10,-3.314689,114.592655,Bersantai,Duduk,Dewasa,1,Gazebo,Cerah,30.8,70,2,False,False
+27,2026-12-08,10,-3.314689,114.592655,Bergerak dan olahraga,Jogging,Anak,1,Gazebo,Cerah,30.8,70,2,False,False
+28,2026-12-08,10,-3.31475,114.592648,Bersantai,Duduk,Remaja,1,Gazebo,Cerah,30.8,70,3,False,False
+29,2026-12-08,10,-3.31475,114.592648,Bersantai,Duduk,Dewasa,1,Gazebo,Cerah,30.8,70,3,False,False
+30,2026-12-08,10,-3.31475,114.592648,Bersantai,Duduk,Lansia,1,Gazebo,Cerah,30.8,70,3,False,False
+31,2026-12-08,10,-3.314796,114.592647,Bersantai,Berbaring,Dewasa,1,Gazebo,Cerah,30.8,70,1,False,False
+32,2026-12-08,10,-3.314796,114.592647,Bersantai,Berbaring,Dewasa,1,Gazebo,Cerah,30.8,70,1,False,False
+33,2026-12-08,10,-3.314796,114.592647,Bersantai,Berbaring,Dewasa,1,Gazebo,Cerah,30.8,70,1,False,False
+34,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Dewasa,2,Bangku,Cerah,30.8,70,4,False,False
+35,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Dewasa,2,Bangku,Cerah,30.8,70,4,False,False
+36,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Dewasa,2,Bangku,Cerah,30.8,70,4,False,False
+37,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Dewasa,2,Bangku,Cerah,30.8,70,4,False,False
+38,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Lansia,2,Bangku,Cerah,30.8,70,2,False,False
+39,2026-12-08,10,-3.315017,114.592622,Bersantai,Mengobrol,Lansia,2,Bangku,Cerah,30.8,70,2,False,False
+40,2026-12-08,10,-3.315057,114.5926,Ekonomi dan kuliner,Berjualan,Dewasa,2,Parkiran,Cerah,30.8,70,1,False,False
+41,2026-12-08,10,-3.315057,114.5926,Ekonomi dan kuliner,Makan,Remaja,2,Parkiran,Cerah,30.8,70,1,False,False
+42,2026-12-08,10,-3.315327,114.592563,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Cerah,30.8,70,1,False,False
+43,2026-12-08,10,-3.315371,114.592549,Bersantai,Duduk,Dewasa,2,Bangku,Cerah,30.8,70,1,False,False
+44,2026-12-08,10,-3.315417,114.592533,Bersantai,Duduk,Dewasa,2,Bangku,Cerah,30.8,70,1,False,False
+45,2026-12-08,10,-3.315417,114.592533,Bersantai,Duduk,Dewasa,2,Bangku,Cerah,30.8,70,1,False,False
+46,2026-12-08,10,-3.315417,114.592533,Bersantai,Berdiri,Dewasa,2,Bangku,Cerah,30.8,70,1,False,False
+47,2026-12-08,10,-3.31563,114.592515,Bersantai,Duduk,Dewasa,1,Bangku,Cerah,30.8,70,1,False,False
+48,2026-12-08,10,-3.315745,114.592514,Bersantai,Duduk,Lansia,1,Bangku,Cerah,30.8,70,2,False,False
+49,2026-12-08,10,-3.315745,114.592514,Bersantai,Mengobrol,Lansia,1,Bangku,Cerah,30.8,70,2,False,False
+50,2026-12-08,10,-3.315745,114.592514,Bersantai,Berdiri,Remaja,1,Terminal bus,Cerah,30.8,70,1,False,False
+51,2026-12-08,10,-3.315745,114.592514,Bersantai,Berdiri,Dewasa,1,Terminal bus,Cerah,30.8,70,1,False,False
+52,2026-12-08,10,-3.315758,114.59247,Bersantai,Duduk,Dewasa,1,Terminal bus,Cerah,30.8,70,1,False,False
+53,2026-12-08,10,-3.315804,114.592467,Bersantai,Duduk,Remaja,1,Terminal bus,Cerah,30.8,70,2,False,False
+54,2026-12-08,10,-3.315804,114.592467,Bersantai,Duduk,Remaja,1,Terminal bus,Cerah,30.8,70,2,False,False
+55,2026-12-08,10,-3.315932,114.592418,Bersantai,Duduk,Dewasa,1,Dermaga klotok,Cerah,30.8,70,1,False,False
+62,2026-12-10,19,-3.314377,114.592631,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+63,2026-12-10,19,-3.314377,114.592631,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+64,2026-12-10,19,-3.314377,114.592631,Bersantai,Berbaring,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+65,2026-12-10,19,-3.314377,114.592631,Bersantai,Mengobrol,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+66,2026-12-10,19,-3.314377,114.592631,Bersantai,Mengobrol,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+67,2026-12-10,19,-3.314377,114.592631,Bersantai,Mengobrol,Dewasa,2,Bangku,Berawan,27.1,88,3,False,False
+68,2026-12-10,19,-3.314411,114.592718,Bergerak dan olahraga,Menari,Remaja,2,Bangku,Berawan,27.1,88,4,False,False
+69,2026-12-10,19,-3.314411,114.592718,Bergerak dan olahraga,Menari,Remaja,2,Bangku,Berawan,27.1,88,4,False,False
+70,2026-12-10,19,-3.314411,114.592718,Bersantai,Duduk,Remaja,2,Gazebo,Berawan,27.1,88,4,False,False
+71,2026-12-10,19,-3.314411,114.592718,Bersantai,Duduk,Remaja,2,Gazebo,Berawan,27.1,88,4,False,False
+72,2026-12-10,19,-3.31455,114.592693,Ekonomi dan kuliner,Berjualan,Remaja,2,Tepi jalan raya,Berawan,27.1,88,1,False,False
+73,2026-12-10,19,-3.314654,114.592683,Bersantai,Duduk,Dewasa,1,Bangku,Berawan,27.1,88,2,False,False
+74,2026-12-10,19,-3.314654,114.592683,Bersantai,Duduk,Dewasa,1,Bangku,Berawan,27.1,88,2,False,False
+75,2026-12-10,19,-3.314753,114.592665,Bersantai,Duduk,Dewasa,1,Bangku,Berawan,27.1,88,1,False,False
+76,2026-12-10,19,-3.31501,114.592625,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,1,False,False
+77,2026-12-10,19,-3.31501,114.592625,Ekonomi dan kuliner,Makan,Remaja,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+78,2026-12-10,19,-3.31501,114.592625,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+79,2026-12-10,19,-3.31507,114.592611,Bergerak dan olahraga,Bermain sepatu roda,Remaja,2,Taman bermain,Berawan,27.1,88,4,False,False
+80,2026-12-10,19,-3.31507,114.592611,Bergerak dan olahraga,Bermain sepatu roda,Remaja,2,Taman bermain,Berawan,27.1,88,4,False,False
+81,2026-12-10,19,-3.31507,114.592611,Bergerak dan olahraga,Bermain sepatu roda,Remaja,2,Taman bermain,Berawan,27.1,88,4,False,False
+82,2026-12-10,19,-3.31507,114.592611,Bergerak dan olahraga,Bermain sepatu roda,Remaja,2,Taman bermain,Berawan,27.1,88,4,False,False
+83,2026-12-10,19,-3.315185,114.592585,Bersantai,Duduk,Remaja,2,Bangku,Berawan,27.1,88,2,False,False
+84,2026-12-10,19,-3.315185,114.592585,Bersantai,Duduk,Remaja,2,Bangku,Berawan,27.1,88,2,False,False
+85,2026-12-10,19,-3.315231,114.592582,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,1,False,False
+86,2026-12-10,19,-3.315231,114.592582,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,1,False,False
+87,2026-12-10,19,-3.315231,114.592582,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,1,False,False
+88,2026-12-10,19,-3.315277,114.592579,Ibadah,Beribadah,Dewasa,2,Mushola,Berawan,27.1,88,1,False,False
+89,2026-12-10,19,-3.315323,114.592569,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,1,False,False
+91,2026-12-10,19,-3.315468,114.592542,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+92,2026-12-10,19,-3.315468,114.592542,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+93,2026-12-10,19,-3.315468,114.592542,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+94,2026-12-10,19,-3.315468,114.592542,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+95,2026-12-10,19,-3.315647,114.592535,Bersantai,Duduk,Remaja,1,Terminal bus,Berawan,27.1,88,1,False,False
+96,2026-12-10,19,-3.315647,114.592535,Bersantai,Berdiri,Dewasa,1,Terminal bus,Berawan,27.1,88,1,False,False
+97,2026-12-10,19,-3.315746,114.592513,Bersantai,Duduk,Dewasa,1,Jalur pedestrian Siring,Berawan,27.1,88,2,False,False
+98,2026-12-10,19,-3.315746,114.592513,Bersantai,Duduk,Remaja,1,Jalur pedestrian Siring,Berawan,27.1,88,2,False,False
+99,2026-12-10,19,-3.315791,114.592495,Bersantai,Duduk,Dewasa,1,Terminal bus,Berawan,27.1,88,1,False,False
+100,2026-12-10,19,-3.315791,114.592495,Bersantai,Duduk,Dewasa,1,Terminal bus,Berawan,27.1,88,1,False,False
+101,2026-12-10,19,-3.315791,114.592495,Bersantai,Duduk,Remaja,1,Terminal bus,Berawan,27.1,88,1,False,False
+102,2026-12-10,19,-3.315791,114.592495,Bersantai,Berdiri,Remaja,1,Terminal bus,Berawan,27.1,88,1,False,False
+103,2026-12-10,19,-3.315791,114.592495,Bersantai,Berdiri,Remaja,1,Terminal bus,Berawan,27.1,88,1,False,False
+104,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+105,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+106,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+107,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+108,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+109,2026-12-10,19,-3.31612,114.592381,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+110,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,2,False,False
+111,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,2,False,False
+112,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,2,False,False
+113,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,2,False,False
+114,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,2,False,False
+115,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,2,False,False
+116,2026-12-10,19,-3.316153,114.592417,Ekonomi dan kuliner,Berjualan,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+117,2026-12-10,19,-3.316153,114.592417,Ekonomi dan kuliner,Makan,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+118,2026-12-10,19,-3.316153,114.592417,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,27.1,88,3,False,False
+119,2026-12-10,19,-3.316201,114.592405,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,3,False,False
+120,2026-12-10,19,-3.316201,114.592405,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,3,False,False
+121,2026-12-10,19,-3.316201,114.592405,Bersantai,Duduk,Remaja,3,Bangku,Berawan,27.1,88,3,False,False
+122,2026-12-10,19,-3.316201,114.592405,Bersantai,Duduk,Dewasa,3,Tepi jalan raya,Berawan,27.1,88,1,False,False
+123,2026-12-10,19,-3.316249,114.592406,Bersantai,Duduk,Dewasa,3,Tepi jalan raya,Berawan,27.1,88,1,False,False
+124,2026-12-10,19,-3.316444,114.592379,Rekreasi air,Memancing,Dewasa,2,Jalur pedestrian Siring,Berawan,27.1,88,1,False,False
+125,2026-12-10,19,-3.316542,114.592359,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,27.1,88,2,False,False
+126,2026-12-10,19,-3.316542,114.592359,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,27.1,88,2,False,False
+127,2026-12-10,19,-3.316855,114.592295,Ekonomi dan kuliner,Makan,Dewasa,2,Jalur pedestrian Siring,Berawan,27.1,88,1,False,False
+128,2026-12-10,19,-3.316905,114.592304,Bersantai,Duduk,Remaja,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+129,2026-12-10,19,-3.316905,114.592304,Bersantai,Duduk,Remaja,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+130,2026-12-10,19,-3.316905,114.592304,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,1,False,False
+131,2026-12-10,19,-3.316905,114.592304,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,1,False,False
+132,2026-12-10,19,-3.316905,114.592304,Ekonomi dan kuliner,Membeli,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+133,2026-12-10,19,-3.316905,114.592304,Ekonomi dan kuliner,Membeli,Dewasa,2,Tepi jalan raya,Berawan,27.1,88,2,False,False
+134,2026-12-10,19,-3.317035,114.592297,Bergerak dan olahraga,Berjalan,Remaja,1,Jalur pedestrian Siring,Berawan,27.1,88,1,False,False
+135,2026-12-10,19,-3.317649,114.592391,Rekreasi air,Memancing,Dewasa,2,Tepi sungai,Berawan,27.1,88,2,False,False
+136,2026-12-10,19,-3.317649,114.592391,Rekreasi air,Memancing,Dewasa,2,Tepi sungai,Berawan,27.1,88,2,False,False
+137,2026-12-10,19,-3.317767,114.592391,Rekreasi air,Memancing,Dewasa,2,Tepi sungai,Berawan,27.1,88,1,False,True
+138,2026-12-10,19,-3.317861,114.592432,Rekreasi air,Memancing,Remaja,2,Tepi sungai,Berawan,27.1,88,2,False,False
+139,2026-12-10,19,-3.317861,114.592432,Rekreasi air,Memancing,Remaja,2,Tepi sungai,Berawan,27.1,88,2,False,False
+140,2026-12-10,19,-3.317996,114.592457,Rekreasi air,Memancing,Remaja,2,Tepi sungai,Berawan,27.1,88,2,False,False
+141,2026-12-10,19,-3.317996,114.592457,Rekreasi air,Memancing,Remaja,2,Tepi sungai,Berawan,27.1,88,2,False,False
+142,2026-12-10,20,-3.319591,114.592784,Bergerak dan olahraga,Jogging,Dewasa,1,Tepi jalan raya,Berawan,27.1,88,1,False,False
+143,2026-12-10,20,-3.320344,114.593871,Bersantai,Duduk,Dewasa,1,Bangku,Berawan,27.1,88,1,False,False
+144,2026-12-10,20,-3.320059,114.593605,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,27.1,88,1,False,False
+145,2026-12-10,20,-3.319973,114.593646,Bersantai,Duduk,Remaja,2,Bangku,Berawan,27.1,88,4,False,False
+146,2026-12-10,20,-3.319973,114.593646,Bersantai,Duduk,Remaja,2,Bangku,Berawan,27.1,88,4,False,False
+147,2026-12-10,20,-3.319973,114.593646,Bersantai,Berdiri,Anak,2,Bangku,Berawan,27.1,88,4,False,False
+148,2026-12-10,20,-3.319973,114.593646,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+149,2026-12-10,20,-3.319813,114.593596,Bersantai,Berdiri,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+150,2026-12-10,20,-3.319813,114.593596,Bersantai,Berdiri,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+151,2026-12-10,20,-3.319813,114.593596,Bergerak dan olahraga,Bermain,Anak,2,Bangku,Berawan,27.1,88,4,False,False
+152,2026-12-10,20,-3.319813,114.593596,Bersantai,Berdiri,Dewasa,2,Bangku,Berawan,27.1,88,4,False,False
+153,2026-12-10,20,-3.319709,114.593544,Bersantai,Duduk,Remaja,2,Klotok,Berawan,27.1,88,1,False,False
+154,2026-12-10,20,-3.319709,114.593544,Bersantai,Duduk,Remaja,2,Klotok,Berawan,27.1,88,2,False,False
+155,2026-12-10,20,-3.319709,114.593544,Bersantai,Duduk,Remaja,2,Klotok,Berawan,27.1,88,2,False,False
+156,2026-12-10,20,-3.319709,114.593544,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,27.1,88,1,False,False
+157,2026-12-10,20,-3.319807,114.593615,Ekonomi dan kuliner,Makan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,5,False,False
+158,2026-12-10,20,-3.319807,114.593615,Ekonomi dan kuliner,Makan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,5,False,False
+159,2026-12-10,20,-3.319807,114.593615,Ekonomi dan kuliner,Membeli,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,5,False,False
+160,2026-12-10,20,-3.319759,114.593598,Ekonomi dan kuliner,Makan,Anak,2,Jalur pedestrian Siring,Berawan,27.0,92,5,False,False
+161,2026-12-10,20,-3.319759,114.593598,Ekonomi dan kuliner,Berjualan,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,5,False,False
+162,2026-12-10,20,-3.31971,114.593588,Ekonomi dan kuliner,Makan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+163,2026-12-10,20,-3.31971,114.593588,Ekonomi dan kuliner,Makan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+164,2026-12-10,20,-3.319554,114.593586,Ekonomi dan kuliner,Makan,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+165,2026-12-10,20,-3.319511,114.593563,Ekonomi dan kuliner,Makan,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+166,2026-12-10,20,-3.319511,114.593563,Ekonomi dan kuliner,Makan,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+167,2026-12-10,20,-3.319466,114.593568,Ekonomi dan kuliner,Makan,Anak,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+168,2026-12-10,20,-3.319466,114.593568,Ekonomi dan kuliner,Makan,Anak,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+169,2026-12-10,20,-3.319466,114.593568,Ekonomi dan kuliner,Makan,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+170,2026-12-10,20,-3.319466,114.593568,Bergerak dan olahraga,Bermain,Anak,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+171,2026-12-10,20,-3.319466,114.593568,Bergerak dan olahraga,Bermain,Anak,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+172,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+173,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+174,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+175,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+176,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+177,2026-12-10,20,-3.319466,114.593568,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+178,2026-12-10,20,-3.319418,114.593563,Bergerak dan olahraga,Bersepeda,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+179,2026-12-10,20,-3.319418,114.593563,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+180,2026-12-10,20,-3.319418,114.593563,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+181,2026-12-10,20,-3.319418,114.593563,Bersantai,Duduk,Dewasa,2,Tepi sungai,Berawan,27.0,92,1,False,False
+182,2026-12-10,20,-3.319418,114.593563,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi sungai,Berawan,27.0,92,1,False,False
+183,2026-12-10,20,-3.319323,114.593541,Bergerak dan olahraga,Berjalan,Dewasa,2,Klotok,Berawan,27.0,92,2,False,False
+184,2026-12-10,20,-3.319323,114.593541,Bergerak dan olahraga,Berjalan,Dewasa,2,Klotok,Berawan,27.0,92,2,False,False
+185,2026-12-10,20,-3.31897,114.593394,Bergerak dan olahraga,Jogging,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+186,2026-12-10,20,-3.318732,114.593368,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+187,2026-12-10,20,-3.318678,114.593323,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+188,2026-12-10,20,-3.31859,114.593281,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+189,2026-12-10,20,-3.31859,114.593281,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+190,2026-12-10,20,-3.318544,114.593276,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+191,2026-12-10,20,-3.318544,114.593276,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+192,2026-12-10,20,-3.3185,114.593265,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+193,2026-12-10,20,-3.3185,114.593265,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+194,2026-12-10,20,-3.3185,114.593265,Ekonomi dan kuliner,Makan,Anak,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+195,2026-12-10,20,-3.3185,114.593265,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+196,2026-12-10,20,-3.3185,114.593265,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+197,2026-12-10,20,-3.3185,114.593265,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+198,2026-12-10,20,-3.3185,114.593265,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+199,2026-12-10,20,-3.318451,114.593258,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,27.0,92,8,False,False
+200,2026-12-10,20,-3.318396,114.593193,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+201,2026-12-10,20,-3.318395,114.593261,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+202,2026-12-10,20,-3.318235,114.59326,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+203,2026-12-10,20,-3.318008,114.593155,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+204,2026-12-10,20,-3.318008,114.593155,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+205,2026-12-10,20,-3.318008,114.593155,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+206,2026-12-10,20,-3.317959,114.593143,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+207,2026-12-10,20,-3.317959,114.593143,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+208,2026-12-10,20,-3.317959,114.593143,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+209,2026-12-10,20,-3.317657,114.59313,Bersantai,Duduk,Lansia,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+210,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+211,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+212,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+213,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+214,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+215,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+216,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+217,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+218,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+219,2026-12-10,20,-3.31761,114.593112,Bergerak dan olahraga,Menari,Remaja,2,Jalur pedestrian Siring,Berawan,27.0,92,10,False,False
+220,2026-12-10,20,-3.317521,114.593075,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+221,2026-12-10,20,-3.317464,114.592973,Bersantai,Duduk,Dewasa,2,Klotok,Berawan,27.0,92,1,False,False
+222,2026-12-10,20,-3.317464,114.592973,Bersantai,Duduk,Dewasa,2,Klotok,Berawan,27.0,92,1,False,False
+223,2026-12-10,20,-3.317464,114.592973,Bersantai,Duduk,Dewasa,2,Klotok,Berawan,27.0,92,1,False,False
+224,2026-12-10,20,-3.317464,114.592973,Bersantai,Duduk,Dewasa,2,Klotok,Berawan,27.0,92,1,False,False
+225,2026-12-10,20,-3.317464,114.592973,Bersantai,Duduk,Dewasa,2,Klotok,Berawan,27.0,92,1,False,False
+226,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+227,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+228,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+229,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+230,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+231,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,6,False,False
+232,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,3,False,False
+233,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,3,False,False
+234,2026-12-10,20,-3.317369,114.592991,Bersantai,Duduk,Remaja,4,Klotok,Berawan,27.0,92,3,False,False
+235,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+236,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+237,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+238,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+239,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+240,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+241,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+242,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Menari,Remaja,4,Klotok,Berawan,27.0,92,8,False,False
+243,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,2,False,False
+244,2026-12-10,20,-3.317326,114.593011,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,2,False,False
+245,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,4,False,False
+246,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,4,False,False
+247,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Anak,4,Klotok,Berawan,27.0,92,4,False,False
+248,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Anak,4,Klotok,Berawan,27.0,92,4,False,False
+249,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,1,False,False
+250,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,1,False,False
+251,2026-12-10,20,-3.317273,114.593005,Bergerak dan olahraga,Berjalan,Dewasa,4,Klotok,Berawan,27.0,92,1,False,False
+252,2026-12-10,20,-3.317224,114.592999,Bersantai,Duduk,Dewasa,4,Klotok,Berawan,27.0,92,1,False,False
+253,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+254,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+255,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+256,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+257,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+258,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+259,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Menari,Remaja,4,Menara Pandang,Berawan,27.0,92,6,False,False
+260,2026-12-10,20,-3.317084,114.592997,Bersantai,Berdiri,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+261,2026-12-10,20,-3.317084,114.592997,Bersantai,Berdiri,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+262,2026-12-10,20,-3.317084,114.592997,Bersantai,Duduk,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+263,2026-12-10,20,-3.317084,114.592997,Bersantai,Duduk,Dewasa,4,Menara Pandang,Berawan,27.0,92,2,False,False
+264,2026-12-10,20,-3.317084,114.592997,Bersantai,Duduk,Dewasa,4,Menara Pandang,Berawan,27.0,92,2,False,False
+265,2026-12-10,20,-3.317084,114.592997,Bersantai,Duduk,Dewasa,4,Menara Pandang,Berawan,27.0,92,2,False,False
+266,2026-12-10,20,-3.317084,114.592997,Bersantai,Duduk,Dewasa,4,Menara Pandang,Berawan,27.0,92,2,False,False
+267,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Dewasa,4,Menara Pandang,Berawan,27.0,92,1,False,False
+268,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Remaja,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+269,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Remaja,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+270,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+271,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+272,2026-12-10,20,-3.317084,114.592997,Bergerak dan olahraga,Bermain,Anak,4,Menara Pandang,Berawan,27.0,92,1,False,False
+273,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Bermain,Anak,4,Menara Pandang,Berawan,27.0,92,4,False,False
+274,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Bermain,Anak,4,Menara Pandang,Berawan,27.0,92,4,False,False
+275,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Bermain,Anak,4,Menara Pandang,Berawan,27.0,92,4,False,False
+276,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Bermain,Anak,4,Menara Pandang,Berawan,27.0,92,4,False,False
+277,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Berjalan,Remaja,4,Menara Pandang,Berawan,27.0,92,1,False,False
+278,2026-12-10,20,-3.317037,114.593012,Bergerak dan olahraga,Berjalan,Remaja,4,Menara Pandang,Berawan,27.0,92,1,False,False
+279,2026-12-10,20,-3.316989,114.59301,Bersantai,Duduk,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+280,2026-12-10,20,-3.316989,114.59301,Bersantai,Duduk,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+281,2026-12-10,20,-3.316989,114.59301,Bersantai,Duduk,Remaja,4,Menara Pandang,Berawan,27.0,92,3,False,False
+282,2026-12-10,20,-3.316845,114.593045,Bersantai,Berdiri,Remaja,4,Jalur pedestrian Siring,Berawan,27.0,92,3,False,False
+283,2026-12-10,20,-3.316845,114.593045,Bersantai,Berdiri,Remaja,4,Jalur pedestrian Siring,Berawan,27.0,92,3,False,False
+284,2026-12-10,20,-3.316845,114.593045,Bersantai,Berdiri,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,3,False,False
+285,2026-12-10,20,-3.316794,114.593039,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+286,2026-12-10,20,-3.316794,114.593039,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,2,False,False
+287,2026-12-10,20,-3.316746,114.593036,Bersantai,Berdiri,Dewasa,4,Jalur pedestrian Siring,Berawan,27.0,92,1,False,False
+288,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+289,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+290,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+291,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+292,2026-12-10,20,-3.316532,114.593038,Ekonomi dan kuliner,Makan,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+293,2026-12-10,20,-3.316532,114.593038,Ekonomi dan kuliner,Makan,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+294,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+295,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+296,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+297,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+298,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+299,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+300,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+301,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+302,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+303,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+304,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+305,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+306,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+307,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+308,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Dewasa,4,Food court,Berawan,26.9,92,4,False,False
+309,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+310,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Remaja,4,Food court,Berawan,26.9,92,4,False,False
+311,2026-12-10,20,-3.316532,114.593038,Bersantai,Duduk,Anak,4,Food court,Berawan,26.9,92,4,False,False
+312,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+313,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Food court,Berawan,26.9,92,2,False,False
+314,2026-12-10,20,-3.316532,114.593038,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+315,2026-12-10,20,-3.316483,114.593049,Bersantai,Berdiri,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+317,2026-12-10,20,-3.316437,114.593039,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+318,2026-12-10,20,-3.316437,114.593039,Bergerak dan olahraga,Berjalan,Anak,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+319,2026-12-10,20,-3.316437,114.593039,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+320,2026-12-10,20,-3.316437,114.593039,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+321,2026-12-10,20,-3.316437,114.593039,Ekonomi dan kuliner,Berjualan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+322,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+323,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+324,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+325,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+326,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+327,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+328,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+329,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Remaja,4,Klotok,Berawan,26.9,92,8,False,False
+330,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Dewasa,4,Klotok,Berawan,26.9,92,1,False,False
+331,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Dewasa,4,Klotok,Berawan,26.9,92,1,False,False
+332,2026-12-10,20,-3.316383,114.593035,Bersantai,Duduk,Anak,4,Klotok,Berawan,26.9,92,1,False,False
+333,2026-12-10,20,-3.316337,114.593042,Bersantai,Duduk,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+334,2026-12-10,20,-3.316337,114.593042,Bersantai,Duduk,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+335,2026-12-10,20,-3.316242,114.593077,Bergerak dan olahraga,Berjalan,Remaja,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+336,2026-12-10,20,-3.316242,114.593077,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+337,2026-12-10,20,-3.316194,114.593084,Bersantai,Duduk,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+338,2026-12-10,20,-3.316194,114.593084,Bersantai,Duduk,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+339,2026-12-10,20,-3.316194,114.593084,Bersantai,Duduk,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+340,2026-12-10,20,-3.316194,114.593084,Bersantai,Duduk,Anak,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+341,2026-12-10,20,-3.316104,114.593068,Ekonomi dan kuliner,Berjualan,Remaja,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+342,2026-12-10,20,-3.316104,114.593068,Ekonomi dan kuliner,Berjualan,Remaja,4,Jalur pedestrian Siring,Berawan,26.9,92,6,False,False
+343,2026-12-10,20,-3.316011,114.593069,Bersantai,Duduk,Dewasa,4,Klotok,Berawan,26.9,92,2,False,False
+344,2026-12-10,20,-3.316011,114.593069,Bersantai,Duduk,Dewasa,4,Klotok,Berawan,26.9,92,2,False,False
+345,2026-12-10,20,-3.316011,114.593069,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+346,2026-12-10,20,-3.316011,114.593069,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+347,2026-12-10,20,-3.315968,114.593096,Bergerak dan olahraga,Berjalan,Remaja,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+348,2026-12-10,20,-3.315968,114.593096,Bergerak dan olahraga,Berjalan,Remaja,4,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+349,2026-12-10,20,-3.315363,114.593333,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+350,2026-12-10,20,-3.315363,114.593333,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+351,2026-12-10,20,-3.31527,114.593355,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+352,2026-12-10,20,-3.31527,114.593355,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+353,2026-12-10,20,-3.315224,114.593352,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+354,2026-12-10,20,-3.315224,114.593352,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+355,2026-12-10,20,-3.31512,114.593383,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+356,2026-12-10,20,-3.31507,114.593387,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+357,2026-12-10,20,-3.31507,114.593387,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+358,2026-12-10,20,-3.31507,114.593387,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+359,2026-12-10,20,-3.315019,114.5934,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+360,2026-12-10,20,-3.315019,114.5934,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+361,2026-12-10,20,-3.314968,114.593407,Bersantai,Duduk,Dewasa,1,Tepi jalan raya,Berawan,26.9,92,1,False,False
+362,2026-12-10,20,-3.314546,114.593452,Bersantai,Duduk,Lansia,1,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+363,2026-12-10,20,-3.314316,114.593532,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,26.9,92,3,False,False
+364,2026-12-10,20,-3.314316,114.593532,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,26.9,92,3,False,False
+365,2026-12-10,20,-3.314316,114.593532,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,26.9,92,3,False,False
+366,2026-12-10,20,-3.314225,114.593499,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+367,2026-12-10,20,-3.314225,114.593499,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+368,2026-12-10,20,-3.314225,114.593499,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+369,2026-12-10,20,-3.314225,114.593499,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+370,2026-12-10,20,-3.314136,114.593473,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+371,2026-12-10,20,-3.314136,114.593473,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+372,2026-12-10,20,-3.314136,114.593473,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+373,2026-12-10,20,-3.313821,114.593541,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+374,2026-12-10,20,-3.313727,114.593534,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+375,2026-12-10,20,-3.313727,114.593534,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+376,2026-12-10,20,-3.313727,114.593534,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+377,2026-12-10,20,-3.313637,114.593562,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,2,False,False
+378,2026-12-10,20,-3.313587,114.593563,Ekonomi dan kuliner,Makan,Remaja,2,Tepi jalan raya,Berawan,26.9,92,2,False,False
+379,2026-12-10,20,-3.313541,114.593566,Bergerak dan olahraga,Jogging,Remaja,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+380,2026-12-10,20,-3.313449,114.593573,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,1,False,False
+381,2026-12-10,20,-3.313352,114.593598,Bergerak dan olahraga,Jogging,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+382,2026-12-10,20,-3.313352,114.593598,Bergerak dan olahraga,Jogging,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+383,2026-12-10,20,-3.313256,114.593599,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+384,2026-12-10,20,-3.313256,114.593599,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Berawan,26.9,92,1,False,False
+385,2026-12-10,20,-3.313113,114.593603,Bergerak dan olahraga,Bermain,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+386,2026-12-10,20,-3.313113,114.593603,Bergerak dan olahraga,Bermain,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+387,2026-12-10,20,-3.313065,114.593641,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+388,2026-12-10,20,-3.313065,114.593641,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+389,2026-12-10,20,-3.313022,114.593663,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+390,2026-12-10,20,-3.313022,114.593663,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+391,2026-12-10,20,-3.312766,114.593725,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+392,2026-12-10,20,-3.312766,114.593725,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+393,2026-12-10,20,-3.312766,114.593725,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,3,False,False
+394,2026-12-10,20,-3.312725,114.593746,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+395,2026-12-10,20,-3.312725,114.593746,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,2,False,False
+396,2026-12-10,20,-3.312513,114.593839,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,26.9,92,4,False,False
+397,2026-12-10,20,-3.31247,114.593856,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,4,False,False
+398,2026-12-10,20,-3.312423,114.593866,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,26.9,92,4,False,False
+399,2026-12-10,20,-3.312423,114.593866,Bersantai,Duduk,Anak,2,Jalur pedestrian Siring,Berawan,26.9,92,4,False,False
+400,2026-12-10,20,-3.31233,114.593893,Bersantai,Duduk,Dewasa,2,Dermaga klotok,Berawan,26.9,92,3,False,False
+401,2026-12-10,20,-3.31233,114.593893,Bersantai,Duduk,Dewasa,2,Dermaga klotok,Berawan,26.9,92,3,False,False
+402,2026-12-10,20,-3.31233,114.593893,Bersantai,Duduk,Dewasa,2,Dermaga klotok,Berawan,26.9,92,3,False,False
+403,2026-12-10,20,-3.311715,114.593123,Bergerak dan olahraga,Berjalan,Lansia,1,Dermaga klotok,Berawan,26.9,92,1,True,False
+404,2026-12-14,9,-3.314296,114.592679,Bersantai,Duduk,Remaja,1,Bangku,Gerimis,29.1,83,2,False,False
+405,2026-12-14,9,-3.314296,114.592679,Bersantai,Duduk,Remaja,1,Bangku,Gerimis,29.1,83,2,False,False
+406,2026-12-14,9,-3.314401,114.592705,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Gerimis,29.1,83,4,False,False
+407,2026-12-14,9,-3.314448,114.59272,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.1,83,4,False,False
+408,2026-12-14,9,-3.314496,114.592719,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.1,83,4,False,False
+409,2026-12-14,9,-3.314542,114.592712,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.1,83,4,False,False
+410,2026-12-14,9,-3.314631,114.592683,Bersantai,Duduk,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+411,2026-12-14,9,-3.314631,114.592683,Bersantai,Duduk,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+412,2026-12-14,9,-3.314631,114.592683,Bersantai,Berdiri,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+413,2026-12-14,9,-3.314679,114.592676,Bersantai,Berdiri,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+414,2026-12-14,9,-3.314679,114.592676,Bergerak dan olahraga,Berjalan,Anak,2,Gazebo,Gerimis,29.1,83,2,False,False
+415,2026-12-14,9,-3.314679,114.592676,Bergerak dan olahraga,Berjalan,Anak,2,Gazebo,Gerimis,29.1,83,2,False,False
+416,2026-12-14,9,-3.314736,114.592674,Bersantai,Duduk,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+417,2026-12-14,9,-3.314736,114.592674,Bersantai,Duduk,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+418,2026-12-14,9,-3.314736,114.592674,Bersantai,Duduk,Dewasa,2,Gazebo,Gerimis,29.1,83,1,False,False
+419,2026-12-14,9,-3.314736,114.592674,Bergerak dan olahraga,Berjalan,Remaja,2,Gazebo,Gerimis,29.1,83,2,False,False
+420,2026-12-14,9,-3.314736,114.592674,Bergerak dan olahraga,Berjalan,Remaja,2,Gazebo,Gerimis,29.1,83,2,False,False
+421,2026-12-14,9,-3.314909,114.592663,Bersantai,Duduk,Dewasa,3,Gazebo,Gerimis,29.1,83,2,False,False
+422,2026-12-14,9,-3.314909,114.592663,Bersantai,Duduk,Dewasa,3,Gazebo,Gerimis,29.1,83,2,False,False
+423,2026-12-14,9,-3.314909,114.592663,Bersantai,Duduk,Remaja,3,Gazebo,Gerimis,29.1,83,2,False,False
+424,2026-12-14,9,-3.314909,114.592663,Bersantai,Duduk,Remaja,3,Gazebo,Gerimis,29.1,83,2,False,False
+425,2026-12-14,9,-3.314909,114.592663,Bersantai,Berbaring,Dewasa,3,Gazebo,Gerimis,29.1,83,5,False,False
+426,2026-12-14,9,-3.314909,114.592663,Bersantai,Berbaring,Dewasa,3,Gazebo,Gerimis,29.1,83,5,False,False
+427,2026-12-14,9,-3.314909,114.592663,Bersantai,Berbaring,Dewasa,3,Gazebo,Gerimis,29.1,83,5,False,False
+428,2026-12-14,9,-3.314909,114.592663,Bersantai,Duduk,Remaja,3,Gazebo,Gerimis,29.1,83,5,False,False
+429,2026-12-14,9,-3.314909,114.592663,Bergerak dan olahraga,Berjalan,Dewasa,3,Gazebo,Gerimis,29.1,83,5,False,False
+431,2026-12-14,9,-3.315022,114.592684,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+432,2026-12-14,9,-3.315022,114.592684,Bersantai,Duduk,Remaja,2,Bangku,Gerimis,29.1,83,2,False,False
+433,2026-12-14,9,-3.315022,114.592684,Bersantai,Duduk,Remaja,2,Bangku,Gerimis,29.1,83,2,False,False
+434,2026-12-14,9,-3.315022,114.592684,Bersantai,Duduk,Lansia,2,Bangku,Gerimis,29.1,83,3,False,False
+435,2026-12-14,9,-3.315047,114.592647,Bersantai,Berdiri,Lansia,2,Bangku,Gerimis,29.1,83,3,False,False
+436,2026-12-14,9,-3.315047,114.592647,Bersantai,Duduk,Anak,2,Bangku,Gerimis,29.1,83,3,False,False
+437,2026-12-14,9,-3.315047,114.592647,Bersantai,Duduk,Lansia,2,Bangku,Gerimis,29.1,83,1,False,False
+438,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Makan,Remaja,2,Tepi jalan raya,Gerimis,29.1,83,2,False,False
+439,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Makan,Remaja,2,Tepi jalan raya,Gerimis,29.1,83,2,False,False
+440,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Makan,Remaja,2,Tepi jalan raya,Gerimis,29.1,83,1,False,False
+441,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Gerimis,29.1,83,1,False,False
+442,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Gerimis,29.1,83,1,False,False
+443,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Gerimis,29.1,83,2,False,False
+444,2026-12-14,9,-3.31505,114.5926,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Gerimis,29.1,83,2,False,False
+445,2026-12-14,9,-3.315271,114.592588,Bersantai,Berbaring,Dewasa,2,Bangku,Gerimis,29.1,83,1,False,False
+446,2026-12-14,9,-3.315271,114.592588,Bersantai,Berbaring,Dewasa,2,Bangku,Gerimis,29.1,83,1,False,False
+447,2026-12-14,9,-3.315271,114.592588,Bersantai,Duduk,Lansia,2,Bangku,Gerimis,29.1,83,1,False,False
+448,2026-12-14,9,-3.315271,114.592588,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+449,2026-12-14,9,-3.315313,114.592569,Bergerak dan olahraga,Berjalan,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+450,2026-12-14,9,-3.315313,114.592569,Bergerak dan olahraga,Berjalan,Lansia,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+451,2026-12-14,9,-3.315362,114.59258,Bergerak dan olahraga,Berjalan,Lansia,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+452,2026-12-14,9,-3.315362,114.59258,Bergerak dan olahraga,Berjalan,Lansia,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+453,2026-12-14,9,-3.315415,114.592571,Ekonomi dan kuliner,Berjualan,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+454,2026-12-14,9,-3.315415,114.592571,Ekonomi dan kuliner,Berjualan,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+455,2026-12-14,9,-3.315415,114.592571,Ekonomi dan kuliner,Berjualan,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+456,2026-12-14,9,-3.315461,114.592562,Ekonomi dan kuliner,Membeli,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+457,2026-12-14,9,-3.315461,114.592562,Ekonomi dan kuliner,Membeli,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+458,2026-12-14,9,-3.315461,114.592562,Ekonomi dan kuliner,Membeli,Dewasa,4,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+459,2026-12-14,9,-3.315555,114.592551,Bersantai,Berdiri,Dewasa,4,Tepi sungai,Gerimis,29.1,83,1,False,False
+460,2026-12-14,9,-3.31566,114.592528,Bersantai,Duduk,Dewasa,4,Mushola,Gerimis,29.1,83,1,False,False
+461,2026-12-14,9,-3.315706,114.592516,Bersantai,Duduk,Dewasa,2,Terminal bus,Gerimis,29.1,83,1,False,False
+462,2026-12-14,9,-3.315706,114.592516,Bersantai,Duduk,Dewasa,2,Terminal bus,Gerimis,29.1,83,1,False,False
+463,2026-12-14,9,-3.316593,114.592333,Bersantai,Duduk,Dewasa,2,Tepi jalan raya,Gerimis,29.1,83,1,False,False
+464,2026-12-14,9,-3.316918,114.592286,Bersantai,Duduk,Dewasa,1,Tepi jalan raya,Gerimis,29.1,83,1,False,False
+465,2026-12-14,10,-3.3187,114.592604,Bersantai,Berdiri,Lansia,1,Jalur pedestrian Siring,Gerimis,29.1,83,1,False,False
+466,2026-12-14,10,-3.318834,114.592624,Bergerak dan olahraga,Jogging,Lansia,1,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+467,2026-12-14,10,-3.320239,114.593693,Bersantai,Berdiri,Remaja,2,Parkiran,Gerimis,29.3,81,4,False,False
+468,2026-12-14,10,-3.320239,114.593693,Bersantai,Berdiri,Remaja,2,Parkiran,Gerimis,29.3,81,4,False,False
+469,2026-12-14,10,-3.320239,114.593693,Bersantai,Berdiri,Remaja,2,Parkiran,Gerimis,29.3,81,4,False,False
+470,2026-12-14,10,-3.320239,114.593693,Bersantai,Berdiri,Remaja,2,Parkiran,Gerimis,29.3,81,4,False,False
+471,2026-12-14,10,-3.319972,114.59302,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+472,2026-12-14,10,-3.320234,114.593669,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+473,2026-12-14,10,-3.320234,114.593669,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+474,2026-12-14,10,-3.320234,114.593669,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+475,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+476,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+477,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+478,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+479,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Anak,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+480,2026-12-14,10,-3.320234,114.593669,Bersantai,Berdiri,Anak,2,Tepi sungai,Gerimis,29.3,81,6,False,False
+481,2026-12-14,10,-3.320194,114.593644,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi sungai,Gerimis,29.3,81,4,False,False
+482,2026-12-14,10,-3.320194,114.593644,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi sungai,Gerimis,29.3,81,4,False,False
+483,2026-12-14,10,-3.320194,114.593644,Bergerak dan olahraga,Berjalan,Lansia,2,Tepi sungai,Gerimis,29.3,81,4,False,False
+484,2026-12-14,10,-3.320155,114.593619,Bergerak dan olahraga,Berjalan,Anak,2,Tepi sungai,Gerimis,29.3,81,4,False,False
+485,2026-12-14,10,-3.320155,114.593619,Bersantai,Berdiri,Dewasa,4,Tepi sungai,Gerimis,29.3,81,1,False,False
+486,2026-12-14,10,-3.320155,114.593619,Bersantai,Berdiri,Dewasa,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+487,2026-12-14,10,-3.320155,114.593619,Bersantai,Berdiri,Anak,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+488,2026-12-14,10,-3.320155,114.593619,Bergerak dan olahraga,Berjalan,Dewasa,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+489,2026-12-14,10,-3.320155,114.593619,Bergerak dan olahraga,Berjalan,Dewasa,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+490,2026-12-14,10,-3.320062,114.593608,Bergerak dan olahraga,Berjalan,Dewasa,4,Tepi sungai,Gerimis,29.3,81,4,False,False
+491,2026-12-14,10,-3.320062,114.593608,Bergerak dan olahraga,Berjalan,Dewasa,4,Tepi sungai,Gerimis,29.3,81,4,False,False
+492,2026-12-14,10,-3.320062,114.593608,Bergerak dan olahraga,Berjalan,Anak,4,Tepi sungai,Gerimis,29.3,81,4,False,False
+493,2026-12-14,10,-3.320062,114.593608,Bergerak dan olahraga,Berjalan,Anak,4,Tepi sungai,Gerimis,29.3,81,4,False,False
+494,2026-12-14,10,-3.320015,114.593605,Bergerak dan olahraga,Berjalan,Anak,4,Tepi sungai,Gerimis,29.3,81,1,False,False
+495,2026-12-14,10,-3.320015,114.593605,Bergerak dan olahraga,Berjalan,Lansia,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+496,2026-12-14,10,-3.320015,114.593605,Bergerak dan olahraga,Berjalan,Lansia,4,Tepi sungai,Gerimis,29.3,81,2,False,False
+497,2026-12-14,10,-3.319918,114.593604,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+498,2026-12-14,10,-3.319918,114.593604,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+499,2026-12-14,10,-3.319918,114.593604,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+500,2026-12-14,10,-3.319918,114.593604,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+501,2026-12-14,10,-3.319873,114.593602,Bersantai,Duduk,Lansia,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+502,2026-12-14,10,-3.319873,114.593602,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+503,2026-12-14,10,-3.319827,114.593592,Bersantai,Duduk,Dewasa,5,Bangku,Gerimis,29.3,81,2,False,False
+504,2026-12-14,10,-3.319827,114.593592,Bersantai,Duduk,Dewasa,5,Bangku,Gerimis,29.3,81,2,False,False
+505,2026-12-14,10,-3.319781,114.593587,Bersantai,Berdiri,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+506,2026-12-14,10,-3.319781,114.593587,Bersantai,Berdiri,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+507,2026-12-14,10,-3.319781,114.593587,Bersantai,Berdiri,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+508,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Lansia,5,Tepi sungai,Gerimis,29.3,81,4,False,False
+509,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Lansia,5,Tepi sungai,Gerimis,29.3,81,4,False,False
+510,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Lansia,5,Tepi sungai,Gerimis,29.3,81,4,False,False
+511,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Lansia,5,Tepi sungai,Gerimis,29.3,81,4,False,False
+512,2026-12-14,10,-3.319735,114.593549,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+513,2026-12-14,10,-3.319735,114.593549,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+514,2026-12-14,10,-3.319735,114.593549,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+515,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+516,2026-12-14,10,-3.319735,114.593549,Bersantai,Berdiri,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+517,2026-12-14,10,-3.319735,114.593549,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+518,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+519,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+520,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+521,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+522,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+523,2026-12-14,10,-3.319735,114.593549,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,6,False,False
+524,2026-12-14,10,-3.319671,114.593545,Bergerak dan olahraga,Berjalan,Dewasa,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+525,2026-12-14,10,-3.319626,114.593536,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+526,2026-12-14,10,-3.319569,114.593525,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+527,2026-12-14,10,-3.319569,114.593525,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+528,2026-12-14,10,-3.319569,114.593525,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+529,2026-12-14,10,-3.319569,114.593525,Bergerak dan olahraga,Berjalan,Remaja,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+530,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+531,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+532,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+533,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+534,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+535,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Anak,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+536,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Anak,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+537,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Anak,5,Tepi sungai,Gerimis,29.3,81,8,False,False
+538,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+539,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+540,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Remaja,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+541,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Anak,5,Tepi sungai,Gerimis,29.3,81,2,False,False
+542,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+543,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+544,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+545,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+546,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+547,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Remaja,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+548,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Remaja,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+549,2026-12-14,10,-3.319525,114.59351,Bersantai,Duduk,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+550,2026-12-14,10,-3.319525,114.59351,Ekonomi dan kuliner,Berjualan,Dewasa,5,Tepi sungai,Gerimis,29.3,81,1,False,False
+551,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,5,False,False
+552,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,5,False,False
+553,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,5,False,False
+554,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Anak,5,Jalur pedestrian Siring,Gerimis,29.3,81,5,False,False
+555,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Anak,5,Jalur pedestrian Siring,Gerimis,29.3,81,5,False,False
+556,2026-12-14,10,-3.319525,114.59351,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+557,2026-12-14,10,-3.319481,114.593495,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+558,2026-12-14,10,-3.319481,114.593495,Ekonomi dan kuliner,Berjualan,Lansia,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+559,2026-12-14,10,-3.319433,114.593511,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+560,2026-12-14,10,-3.31938,114.593503,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+561,2026-12-14,10,-3.31938,114.593503,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+562,2026-12-14,10,-3.319332,114.593492,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+563,2026-12-14,10,-3.319332,114.593492,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+564,2026-12-14,10,-3.319332,114.593492,Ekonomi dan kuliner,Membeli,Anak,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+565,2026-12-14,10,-3.319332,114.593492,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+566,2026-12-14,10,-3.319332,114.593492,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+567,2026-12-14,10,-3.319282,114.59349,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+568,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+569,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+570,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Lansia,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+571,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Anak,5,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+572,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+573,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+574,2026-12-14,10,-3.319282,114.59349,Bergerak dan olahraga,Berjalan,Remaja,5,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+575,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Berjualan,Lansia,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+576,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+577,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+578,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+579,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+580,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,6,False,False
+581,2026-12-14,10,-3.319233,114.593455,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+582,2026-12-14,10,-3.319233,114.593455,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+583,2026-12-14,10,-3.319233,114.593455,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+584,2026-12-14,10,-3.319233,114.593455,Bergerak dan olahraga,Berjalan,Anak,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+585,2026-12-14,10,-3.319233,114.593455,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+586,2026-12-14,10,-3.319183,114.593447,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+587,2026-12-14,10,-3.319142,114.593429,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+588,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+589,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+590,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+591,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+592,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+593,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+594,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Membeli,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,7,False,False
+595,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+596,2026-12-14,10,-3.319098,114.593406,Ekonomi dan kuliner,Berjualan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+597,2026-12-14,10,-3.319098,114.593406,Bergerak dan olahraga,Berjalan,Dewasa,5,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+598,2026-12-14,10,-3.319056,114.593386,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+599,2026-12-14,10,-3.318933,114.59334,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+600,2026-12-14,10,-3.318933,114.59334,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+601,2026-12-14,10,-3.318933,114.59334,Bersantai,Menggendong,Anak,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+602,2026-12-14,10,-3.318883,114.593331,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+603,2026-12-14,10,-3.318883,114.593331,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+604,2026-12-14,10,-3.318883,114.593331,Bersantai,Menggendong,Anak,3,Jalur pedestrian Siring,Gerimis,29.3,81,3,False,False
+605,2026-12-14,10,-3.318883,114.593331,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+606,2026-12-14,10,-3.318883,114.593331,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+607,2026-12-14,10,-3.318837,114.593342,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+608,2026-12-14,10,-3.318837,114.593342,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+609,2026-12-14,10,-3.318837,114.593342,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+610,2026-12-14,10,-3.318837,114.593342,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+611,2026-12-14,10,-3.318787,114.593337,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+612,2026-12-14,10,-3.318741,114.593316,Bersantai,Duduk,Anak,3,Jalur pedestrian Siring,Gerimis,29.3,81,2,False,False
+613,2026-12-14,10,-3.318741,114.593316,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+614,2026-12-14,10,-3.318741,114.593316,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+615,2026-12-14,10,-3.318687,114.593296,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+616,2026-12-14,10,-3.318687,114.593296,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+617,2026-12-14,10,-3.318687,114.593296,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+618,2026-12-14,10,-3.318687,114.593296,Bersantai,Duduk,Anak,3,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,False
+619,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+620,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+621,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+622,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Gerimis,29.3,81,1,False,False
+623,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Gerimis,29.3,81,4,False,True
+624,2026-12-14,10,-3.318622,114.593284,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+625,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Anak,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+626,2026-12-14,10,-3.318622,114.593284,Bersantai,Duduk,Anak,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+627,2026-12-14,10,-3.318577,114.59328,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+628,2026-12-14,10,-3.318577,114.59328,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+629,2026-12-14,10,-3.318531,114.59327,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+630,2026-12-14,10,-3.318531,114.59327,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+631,2026-12-14,10,-3.318478,114.593252,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+632,2026-12-14,10,-3.318478,114.593252,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+633,2026-12-14,10,-3.318432,114.593241,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+634,2026-12-14,10,-3.318432,114.593241,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+635,2026-12-14,10,-3.318382,114.593225,Bersantai,Duduk,Anak,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+636,2026-12-14,10,-3.318382,114.593225,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+637,2026-12-14,10,-3.318332,114.593217,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+638,2026-12-14,10,-3.318332,114.593217,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+639,2026-12-14,10,-3.318241,114.593204,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+640,2026-12-14,10,-3.318241,114.593204,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+641,2026-12-14,10,-3.318195,114.59319,Bersantai,Duduk,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+642,2026-12-14,10,-3.318195,114.59319,Bersantai,Duduk,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+643,2026-12-14,10,-3.318195,114.59319,Bersantai,Duduk,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+644,2026-12-14,10,-3.318141,114.593172,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+645,2026-12-14,10,-3.318141,114.593172,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+646,2026-12-14,10,-3.317989,114.593148,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+647,2026-12-14,10,-3.317989,114.593148,Bersantai,Duduk,Dewasa,3,Tepi jalan raya,Berawan,29.7,80,1,False,False
+648,2026-12-14,10,-3.317989,114.593148,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,29.7,80,1,False,False
+649,2026-12-14,10,-3.317989,114.593148,Bersantai,Duduk,Dewasa,3,Bangku,Berawan,29.7,80,1,False,False
+650,2026-12-14,10,-3.317989,114.593148,Ekonomi dan kuliner,Berjualan,Dewasa,3,Bangku,Berawan,29.7,80,1,False,False
+651,2026-12-14,10,-3.317957,114.593113,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+652,2026-12-14,10,-3.317957,114.593113,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+653,2026-12-14,10,-3.317957,114.593113,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+654,2026-12-14,10,-3.317957,114.593113,Bersantai,Menggendong,Anak,2,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+655,2026-12-14,10,-3.317957,114.593113,Bersantai,Berdiri,Anak,2,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+656,2026-12-14,10,-3.317957,114.593113,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+657,2026-12-14,10,-3.317957,114.593113,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+658,2026-12-14,10,-3.317957,114.593113,Bergerak dan olahraga,Berjalan,Anak,2,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+659,2026-12-14,10,-3.317912,114.593113,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+660,2026-12-14,10,-3.317912,114.593113,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+661,2026-12-14,10,-3.317477,114.592992,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+662,2026-12-14,10,-3.317256,114.592977,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+663,2026-12-14,10,-3.317256,114.592977,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+664,2026-12-14,10,-3.317158,114.592984,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+665,2026-12-14,10,-3.317158,114.592984,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+666,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Lansia,3,Menara Pandang,Berawan,29.7,80,1,False,False
+667,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+668,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+669,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Anak,3,Menara Pandang,Berawan,29.7,80,3,False,False
+670,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,4,False,False
+671,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,4,False,False
+672,2026-12-14,10,-3.317063,114.592989,Bersantai,Berdiri,Anak,3,Menara Pandang,Berawan,29.7,80,4,False,False
+673,2026-12-14,10,-3.317063,114.592989,Bersantai,Berdiri,Anak,3,Menara Pandang,Berawan,29.7,80,4,False,False
+674,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Lansia,3,Menara Pandang,Berawan,29.7,80,1,False,False
+675,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+676,2026-12-14,10,-3.317063,114.592989,Bersantai,Berdiri,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+677,2026-12-14,10,-3.317063,114.592989,Bersantai,Berdiri,Anak,3,Menara Pandang,Berawan,29.7,80,3,False,False
+678,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Remaja,3,Menara Pandang,Berawan,29.7,80,2,False,False
+679,2026-12-14,10,-3.317063,114.592989,Bersantai,Duduk,Remaja,3,Menara Pandang,Berawan,29.7,80,2,False,False
+680,2026-12-14,10,-3.317015,114.592985,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+681,2026-12-14,10,-3.317015,114.592985,Bersantai,Duduk,Dewasa,3,Menara Pandang,Berawan,29.7,80,3,False,False
+682,2026-12-14,10,-3.316969,114.59299,Bersantai,Duduk,Anak,3,Menara Pandang,Berawan,29.7,80,3,False,False
+683,2026-12-14,10,-3.316924,114.592987,Bergerak dan olahraga,Berjalan,Dewasa,3,Menara Pandang,Berawan,29.7,80,1,False,False
+684,2026-12-14,10,-3.316829,114.593001,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+685,2026-12-14,10,-3.316783,114.593009,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+686,2026-12-14,10,-3.316783,114.593009,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+687,2026-12-14,10,-3.316692,114.593026,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+688,2026-12-14,10,-3.316646,114.59303,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+689,2026-12-14,10,-3.316646,114.59303,Bergerak dan olahraga,Berjalan,Anak,3,Jalur pedestrian Siring,Berawan,29.7,80,3,False,False
+690,2026-12-14,10,-3.316443,114.593016,Bersantai,Berdiri,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+691,2026-12-14,10,-3.316394,114.593022,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+692,2026-12-14,10,-3.316349,114.593031,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+693,2026-12-14,10,-3.3163,114.593042,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+694,2026-12-14,10,-3.3163,114.593042,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+695,2026-12-14,10,-3.3163,114.593042,Bersantai,Berdiri,Anak,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+696,2026-12-14,10,-3.3163,114.593042,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+697,2026-12-14,10,-3.316253,114.593054,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+698,2026-12-14,10,-3.316253,114.593054,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+699,2026-12-14,10,-3.316253,114.593054,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+700,2026-12-14,10,-3.316253,114.593054,Ekonomi dan kuliner,Membeli,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+701,2026-12-14,10,-3.316253,114.593054,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+702,2026-12-14,10,-3.316253,114.593054,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.7,80,5,False,False
+703,2026-12-14,10,-3.316202,114.59306,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+704,2026-12-14,10,-3.316202,114.59306,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+705,2026-12-14,10,-3.315924,114.593092,Bersantai,Duduk,Dewasa,3,Tepi sungai,Berawan,29.7,80,1,False,False
+706,2026-12-14,10,-3.315892,114.593126,Bersantai,Berdiri,Dewasa,3,Tepi sungai,Berawan,29.7,80,2,False,False
+707,2026-12-14,10,-3.315892,114.593126,Bersantai,Berdiri,Dewasa,3,Tepi sungai,Berawan,29.7,80,2,False,False
+708,2026-12-14,10,-3.315799,114.593143,Ekonomi dan kuliner,Berjualan,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+709,2026-12-14,10,-3.315662,114.593177,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+710,2026-12-14,10,-3.315662,114.593177,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+711,2026-12-14,10,-3.315346,114.59334,Ekonomi dan kuliner,Berjualan,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+712,2026-12-14,10,-3.315346,114.59334,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+713,2026-12-14,10,-3.315346,114.59334,Bersantai,Duduk,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+714,2026-12-14,10,-3.315346,114.59334,Bersantai,Berbaring,Lansia,3,Jalur pedestrian Siring,Berawan,29.7,80,4,False,False
+715,2026-12-14,10,-3.315304,114.593362,Bersantai,Duduk,Dewasa,3,Tepi sungai,Berawan,29.7,80,1,False,False
+716,2026-12-14,10,-3.315304,114.593362,Bersantai,Duduk,Dewasa,2,Tepi sungai,Berawan,29.7,80,2,False,False
+717,2026-12-14,10,-3.315304,114.593362,Bersantai,Berdiri,Anak,2,Tepi sungai,Berawan,29.7,80,2,False,False
+718,2026-12-14,10,-3.315083,114.593368,Bersantai,Duduk,Dewasa,2,Tepi sungai,Berawan,29.7,80,1,False,False
+719,2026-12-14,10,-3.31504,114.593385,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Berawan,29.7,80,1,False,False
+720,2026-12-14,10,-3.31504,114.593385,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Berawan,29.7,80,2,False,False
+721,2026-12-14,10,-3.31504,114.593385,Bersantai,Berdiri,Dewasa,2,Tepi sungai,Berawan,29.7,80,2,False,False
+722,2026-12-14,10,-3.314988,114.593398,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+723,2026-12-14,10,-3.314988,114.593398,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,2,False,False
+724,2026-12-14,10,-3.314783,114.593428,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+725,2026-12-14,10,-3.314344,114.593504,Bergerak dan olahraga,Berjalan,Lansia,1,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+728,2026-12-14,10,-3.314078,114.593468,Bergerak dan olahraga,Bersepeda,Lansia,1,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+729,2026-12-14,10,-3.313984,114.593501,Bergerak dan olahraga,Bersepeda,Lansia,1,Jalur pedestrian Siring,Berawan,29.7,80,1,False,False
+730,2026-12-14,10,-3.313324,114.59359,Bersantai,Berdiri,Anak,1,Tepi sungai,Berawan,29.7,80,1,False,False
+731,2026-12-14,10,-3.312728,114.59371,Bergerak dan olahraga,Berjalan,Dewasa,1,Tepi sungai,Berawan,29.7,80,1,False,False
+732,2026-12-14,10,-3.312537,114.593811,Bersantai,Berdiri,Lansia,1,Tepi sungai,Berawan,29.7,80,1,False,False
+733,2026-12-14,10,-3.312403,114.593841,Bersantai,Berdiri,Dewasa,1,Dermaga klotok,Berawan,29.7,80,2,False,False
+734,2026-12-14,10,-3.312356,114.593849,Bersantai,Duduk,Remaja,1,Dermaga klotok,Berawan,29.7,80,2,False,False
+735,2026-12-14,10,-3.312356,114.593849,Bersantai,Berbaring,Dewasa,1,Dermaga klotok,Berawan,29.7,80,1,False,False
+736,2026-12-16,9,-3.320088,114.593635,Bersantai,Duduk,Dewasa,3,Klotok,Berawan,29.5,77,1,False,False
+737,2026-12-16,9,-3.320039,114.593645,Bersantai,Berdiri,Dewasa,3,Tepi sungai,Berawan,29.5,77,1,False,False
+738,2026-12-16,9,-3.319988,114.593642,Bersantai,Berdiri,Dewasa,3,Tepi sungai,Berawan,29.5,77,2,False,False
+739,2026-12-16,9,-3.319988,114.593642,Bersantai,Berdiri,Anak,3,Tepi sungai,Berawan,29.5,77,2,False,False
+740,2026-12-16,9,-3.319942,114.59362,Bersantai,Duduk,Lansia,3,Tepi sungai,Berawan,29.5,77,3,False,False
+741,2026-12-16,9,-3.319942,114.59362,Bersantai,Duduk,Lansia,3,Tepi sungai,Berawan,29.5,77,3,False,False
+742,2026-12-16,9,-3.319942,114.59362,Bersantai,Duduk,Lansia,3,Tepi sungai,Berawan,29.5,77,3,False,False
+743,2026-12-16,9,-3.319897,114.593618,Bergerak dan olahraga,Berjalan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+744,2026-12-16,9,-3.319711,114.593561,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+745,2026-12-16,9,-3.319711,114.593561,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+746,2026-12-16,9,-3.319711,114.593561,Bergerak dan olahraga,Bermain,Anak,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+747,2026-12-16,9,-3.319711,114.593561,Ekonomi dan kuliner,Makan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+748,2026-12-16,9,-3.319711,114.593561,Ekonomi dan kuliner,Makan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+749,2026-12-16,9,-3.319711,114.593561,Ekonomi dan kuliner,Makan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+750,2026-12-16,9,-3.319711,114.593561,Ekonomi dan kuliner,Berjualan,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+751,2026-12-16,9,-3.319563,114.593545,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+752,2026-12-16,9,-3.319563,114.593545,Bergerak dan olahraga,Bermain,Anak,3,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+753,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+754,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+755,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+756,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+757,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+758,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+759,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+760,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+761,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+762,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+763,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+764,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+765,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+766,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+767,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+768,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+769,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+770,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+771,2026-12-16,9,-3.319309,114.593493,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+772,2026-12-16,9,-3.319309,114.593493,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+773,2026-12-16,9,-3.319309,114.593493,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+774,2026-12-16,9,-3.319309,114.593493,Bersantai,Menggendong,Anak,3,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+775,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Bersepeda,Anak,3,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+776,2026-12-16,9,-3.319245,114.593481,Bersantai,Duduk,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+777,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+778,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+779,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+780,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+781,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+782,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+783,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+784,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+785,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+786,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+787,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+788,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+789,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+790,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+791,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+792,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+793,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+794,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+795,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+796,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+797,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+798,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+799,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+800,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+801,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+802,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+803,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+804,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+805,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+806,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+807,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+808,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+809,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+810,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,4,False,False
+811,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+812,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+813,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+814,2026-12-16,9,-3.319245,114.593481,Bersantai,Berdiri,Dewasa,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+815,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+816,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+817,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+818,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+819,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+820,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+821,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+822,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+823,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+824,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+825,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+826,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+827,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+828,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+829,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+830,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Berjalan,Remaja,3,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+831,2026-12-16,9,-3.319245,114.593481,Bergerak dan olahraga,Jogging,Lansia,2,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+832,2026-12-16,9,-3.31916,114.593455,Rekreasi air,Memancing,Dewasa,2,Tepi sungai,Berawan,29.5,77,1,False,False
+833,2026-12-16,9,-3.31916,114.593455,Rekreasi air,Memancing,Dewasa,2,Tepi sungai,Berawan,29.5,77,1,False,False
+834,2026-12-16,9,-3.319075,114.59342,Bersantai,Berdiri,Dewasa,2,Tepi jalan raya,Berawan,29.5,77,2,False,False
+835,2026-12-16,9,-3.319075,114.59342,Bersantai,Berdiri,Dewasa,2,Tepi jalan raya,Berawan,29.5,77,2,False,False
+836,2026-12-16,9,-3.318989,114.593389,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+837,2026-12-16,9,-3.318989,114.593389,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+838,2026-12-16,9,-3.318989,114.593389,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,29.5,77,3,False,False
+839,2026-12-16,9,-3.318841,114.593373,Bergerak dan olahraga,Jogging,Lansia,2,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+840,2026-12-16,9,-3.318634,114.593387,Bersantai,Duduk,Lansia,1,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+841,2026-12-16,9,-3.318549,114.59334,Ekonomi dan kuliner,Berjualan,Dewasa,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+842,2026-12-16,9,-3.318549,114.59334,Ekonomi dan kuliner,Berjualan,Dewasa,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+843,2026-12-16,9,-3.318549,114.59334,Ekonomi dan kuliner,Berjualan,Dewasa,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+844,2026-12-16,9,-3.318511,114.593307,Ekonomi dan kuliner,Membeli,Dewasa,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+845,2026-12-16,9,-3.318511,114.593307,Ekonomi dan kuliner,Membeli,Anak,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+846,2026-12-16,9,-3.318511,114.593307,Ekonomi dan kuliner,Membeli,Anak,1,Tepi jalan raya,Berawan,29.5,77,6,False,False
+847,2026-12-16,9,-3.318144,114.593186,Bergerak dan olahraga,Berjalan,Dewasa,1,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+848,2026-12-16,9,-3.318051,114.59315,Ekonomi dan kuliner,Berjualan,Dewasa,1,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+849,2026-12-16,9,-3.31769,114.593122,Bersantai,Berdiri,Remaja,1,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+850,2026-12-16,9,-3.31769,114.593122,Bersantai,Berdiri,Remaja,1,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+851,2026-12-16,9,-3.31717,114.59301,Bersantai,Berbaring,Dewasa,2,Menara Pandang,Berawan,29.5,77,1,False,False
+852,2026-12-16,9,-3.317116,114.593003,Bersantai,Duduk,Dewasa,2,Menara Pandang,Berawan,29.5,77,1,False,False
+853,2026-12-16,9,-3.317116,114.593003,Bersantai,Duduk,Dewasa,2,Menara Pandang,Berawan,29.5,77,1,False,False
+854,2026-12-16,9,-3.317061,114.593007,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.5,77,1,False,False
+855,2026-12-16,9,-3.316958,114.593019,Bersantai,Berbaring,Dewasa,2,Menara Pandang,Berawan,29.5,77,1,False,False
+856,2026-12-16,9,-3.316753,114.593014,Bersantai,Berdiri,Dewasa,2,Food court,Berawan,29.5,77,2,False,False
+857,2026-12-16,9,-3.316753,114.593014,Bersantai,Menggendong,Anak,2,Food court,Berawan,29.5,77,2,False,False
+858,2026-12-16,9,-3.316703,114.593021,Bersantai,Berdiri,Remaja,2,Food court,Berawan,29.5,77,2,False,False
+859,2026-12-16,9,-3.316703,114.593021,Bersantai,Berdiri,Remaja,2,Food court,Berawan,29.5,77,2,False,False
+860,2026-12-16,9,-3.316606,114.593018,Bersantai,Duduk,Dewasa,2,Food court,Berawan,29.5,77,2,False,False
+861,2026-12-16,9,-3.316606,114.593018,Bergerak dan olahraga,Bermain,Anak,2,Food court,Berawan,29.5,77,2,False,False
+862,2026-12-16,9,-3.316303,114.593047,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+863,2026-12-16,9,-3.316303,114.593047,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,29.5,77,2,False,False
+864,2026-12-16,9,-3.316149,114.593065,Bersantai,Berdiri,Dewasa,2,Klotok,Berawan,29.5,77,1,False,False
+865,2026-12-16,9,-3.31595,114.593102,Bergerak dan olahraga,Berjalan,Dewasa,2,Klotok,Berawan,29.5,77,1,False,False
+867,2026-12-16,9,-3.315358,114.59331,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,3,False,False
+868,2026-12-16,9,-3.315358,114.59331,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,3,False,False
+869,2026-12-16,9,-3.315358,114.59331,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,3,False,False
+870,2026-12-16,9,-3.31531,114.593323,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+871,2026-12-16,9,-3.31531,114.593323,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+872,2026-12-16,9,-3.315273,114.593348,Bersantai,Duduk,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+873,2026-12-16,9,-3.315227,114.593358,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+874,2026-12-16,9,-3.315131,114.593371,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+875,2026-12-16,9,-3.315131,114.593371,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+877,2026-12-16,9,-3.315037,114.593392,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+878,2026-12-16,9,-3.315037,114.593392,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+879,2026-12-16,9,-3.314757,114.593451,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+880,2026-12-16,9,-3.314659,114.593453,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+881,2026-12-16,9,-3.314659,114.593453,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+882,2026-12-16,9,-3.314822,114.593457,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+883,2026-12-16,9,-3.31493,114.593437,Bergerak dan olahraga,Bersepeda,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+884,2026-12-16,9,-3.315236,114.593366,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+885,2026-12-16,9,-3.315236,114.593366,Bersantai,Duduk,Anak,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+888,2026-12-16,9,-3.315418,114.593352,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+889,2026-12-16,9,-3.316083,114.593104,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+890,2026-12-16,9,-3.316083,114.593104,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+891,2026-12-16,9,-3.316287,114.59307,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+892,2026-12-16,9,-3.316543,114.593051,Ekonomi dan kuliner,Berjualan,Dewasa,2,Food court,Berawan,29.8,75,1,False,False
+893,2026-12-16,9,-3.31681,114.593044,Bergerak dan olahraga,Jogging,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+894,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+895,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+896,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+897,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+898,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+899,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Remaja,2,Menara Pandang,Berawan,29.8,75,7,False,False
+900,2026-12-16,9,-3.317162,114.593033,Bersantai,Berdiri,Dewasa,2,Menara Pandang,Berawan,29.8,75,7,False,False
+901,2026-12-16,9,-3.317272,114.593057,Bersantai,Duduk,Dewasa,2,Parkiran,Berawan,29.8,75,1,False,False
+902,2026-12-16,9,-3.317556,114.593043,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+903,2026-12-16,9,-3.31767,114.59307,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+904,2026-12-16,9,-3.317855,114.593148,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+905,2026-12-16,9,-3.317855,114.593148,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+906,2026-12-16,9,-3.317943,114.593175,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,29.8,75,2,False,False
+907,2026-12-16,9,-3.317943,114.593175,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,29.8,75,2,False,False
+908,2026-12-16,9,-3.318032,114.593191,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+910,2026-12-16,10,-3.318819,114.593357,Bersantai,Duduk,Remaja,1,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+911,2026-12-16,10,-3.31891,114.593363,Bergerak dan olahraga,Berjalan,Dewasa,1,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+912,2026-12-16,10,-3.31914,114.593467,Rekreasi air,Memancing,Dewasa,1,Tepi sungai,Berawan,29.8,75,3,False,False
+913,2026-12-16,10,-3.31914,114.593467,Rekreasi air,Memancing,Dewasa,1,Tepi sungai,Berawan,29.8,75,3,False,False
+914,2026-12-16,10,-3.31914,114.593467,Rekreasi air,Memancing,Dewasa,1,Tepi sungai,Berawan,29.8,75,3,False,False
+915,2026-12-16,10,-3.31914,114.593467,Bergerak dan olahraga,Berjalan,Dewasa,1,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+916,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+917,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,2,False,False
+918,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,4,False,False
+919,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,4,False,False
+920,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Anak,2,Jalur pedestrian Siring,Berawan,29.8,75,4,False,False
+921,2026-12-16,10,-3.319237,114.593482,Bergerak dan olahraga,Bermain,Anak,2,Jalur pedestrian Siring,Berawan,29.8,75,4,False,False
+922,2026-12-16,10,-3.319237,114.593482,Bersantai,Duduk,Lansia,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+923,2026-12-16,10,-3.319549,114.593565,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+924,2026-12-16,10,-3.319549,114.593565,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+925,2026-12-16,10,-3.319819,114.593601,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+926,2026-12-16,10,-3.319819,114.593601,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+927,2026-12-16,10,-3.319819,114.593601,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,29.8,75,1,False,False
+928,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+929,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+930,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+931,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+932,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+933,2026-12-16,10,-3.319926,114.593587,Bersantai,Duduk,Lansia,2,Dermaga klotok,Berawan,29.8,75,6,False,False
+934,2026-12-16,10,-3.319969,114.593602,Bersantai,Duduk,Remaja,2,Dermaga klotok,Berawan,29.8,75,1,False,False
+935,2026-12-16,10,-3.320219,114.593694,Bersantai,Berdiri,Dewasa,2,Dermaga klotok,Berawan,30.1,74,2,False,False
+936,2026-12-16,10,-3.320219,114.593694,Bersantai,Berdiri,Dewasa,2,Dermaga klotok,Berawan,30.1,74,2,False,False
+937,2026-12-16,10,-3.320219,114.593694,Bersantai,Berdiri,Dewasa,2,Dermaga klotok,Berawan,30.1,74,1,False,False
+938,2026-12-16,10,-3.314486,114.592698,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+939,2026-12-16,10,-3.314486,114.592698,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+940,2026-12-16,10,-3.314486,114.592698,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+941,2026-12-16,10,-3.314486,114.592698,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+942,2026-12-16,10,-3.314486,114.592698,Bersantai,Berdiri,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+943,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+944,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+945,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+946,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+947,2026-12-16,10,-3.31463,114.592707,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,5,False,False
+948,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+949,2026-12-16,10,-3.31463,114.592707,Bersantai,Duduk,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+950,2026-12-16,10,-3.314682,114.592708,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,30.1,74,1,False,False
+951,2026-12-16,10,-3.314682,114.592708,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,30.1,74,1,False,False
+952,2026-12-16,10,-3.314682,114.592708,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,30.1,74,1,False,False
+953,2026-12-16,10,-3.314774,114.592675,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,30.1,74,2,False,False
+954,2026-12-16,10,-3.314819,114.592679,Bersantai,Duduk,Dewasa,2,Gazebo,Berawan,30.1,74,2,False,False
+956,2026-12-16,10,-3.314976,114.592655,Bergerak dan olahraga,Bersepeda,Lansia,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+957,2026-12-16,10,-3.315083,114.592626,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+958,2026-12-16,10,-3.315083,114.592626,Bergerak dan olahraga,Berjalan,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+959,2026-12-16,10,-3.315295,114.592563,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,2,False,False
+960,2026-12-16,10,-3.315295,114.592563,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,2,False,False
+961,2026-12-16,10,-3.315344,114.592548,Bersantai,Duduk,Remaja,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+962,2026-12-16,10,-3.315344,114.592548,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+963,2026-12-16,10,-3.315344,114.592548,Bersantai,Berdiri,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+964,2026-12-16,10,-3.315445,114.592545,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+965,2026-12-16,10,-3.315445,114.592545,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+966,2026-12-16,10,-3.315445,114.592545,Ekonomi dan kuliner,Berjualan,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+967,2026-12-16,10,-3.315507,114.592538,Bersantai,Duduk,Lansia,2,Bangku,Berawan,30.1,74,2,False,False
+968,2026-12-16,10,-3.315507,114.592538,Bersantai,Duduk,Lansia,2,Bangku,Berawan,30.1,74,2,False,False
+969,2026-12-16,10,-3.315643,114.592508,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,2,False,False
+970,2026-12-16,10,-3.315643,114.592508,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,2,False,False
+971,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+972,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+973,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+974,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+975,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+976,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,2,False,False
+977,2026-12-16,10,-3.315694,114.592516,Bersantai,Duduk,Lansia,2,Terminal bus,Berawan,30.1,74,2,False,False
+978,2026-12-16,10,-3.315747,114.592496,Bersantai,Duduk,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+979,2026-12-16,10,-3.315793,114.59249,Bersantai,Duduk,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+980,2026-12-16,10,-3.315841,114.592499,Bersantai,Duduk,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+981,2026-12-16,10,-3.315841,114.592499,Bersantai,Duduk,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+982,2026-12-16,10,-3.315841,114.592499,Bersantai,Duduk,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+983,2026-12-16,10,-3.315841,114.592499,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+984,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+985,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+986,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+987,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+988,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+989,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+990,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+991,2026-12-16,10,-3.315741,114.592412,Bersantai,Berdiri,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+992,2026-12-16,10,-3.315741,114.592412,Bergerak dan olahraga,Berjalan,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+993,2026-12-16,10,-3.315741,114.592412,Bergerak dan olahraga,Berjalan,Lansia,2,Terminal bus,Berawan,30.1,74,1,False,False
+994,2026-12-16,10,-3.315741,114.592412,Bergerak dan olahraga,Berjalan,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+995,2026-12-16,10,-3.315741,114.592412,Bergerak dan olahraga,Berjalan,Dewasa,2,Terminal bus,Berawan,30.1,74,1,False,False
+996,2026-12-16,10,-3.315702,114.592438,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,1,False,False
+997,2026-12-16,10,-3.315702,114.592438,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,1,False,False
+998,2026-12-16,10,-3.315652,114.592417,Bersantai,Duduk,Remaja,2,Bangku,Berawan,30.1,74,2,False,False
+999,2026-12-16,10,-3.315652,114.592417,Bersantai,Duduk,Remaja,2,Bangku,Berawan,30.1,74,2,False,False
+1000,2026-12-16,10,-3.315557,114.59243,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1001,2026-12-16,10,-3.315509,114.592422,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,2,False,False
+1002,2026-12-16,10,-3.315509,114.592422,Bergerak dan olahraga,Berjalan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,2,False,False
+1003,2026-12-16,10,-3.315509,114.592422,Bersantai,Duduk,Dewasa,2,Bangku,Berawan,30.1,74,1,False,False
+1004,2026-12-16,10,-3.315289,114.592484,Bersantai,Duduk,Dewasa,2,Parkiran,Berawan,30.1,74,2,False,False
+1005,2026-12-16,10,-3.315289,114.592484,Bersantai,Duduk,Dewasa,2,Parkiran,Berawan,30.1,74,2,False,False
+1007,2026-12-16,10,-3.315212,114.592451,Bersantai,Duduk,Dewasa,2,Parkiran,Berawan,30.1,74,1,False,False
+1008,2026-12-16,10,-3.315163,114.592457,Bergerak dan olahraga,Berjalan,Lansia,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1009,2026-12-16,10,-3.314915,114.592657,Bergerak dan olahraga,Berjalan,Lansia,2,Jalur pedestrian Siring,Berawan,30.1,74,1,False,False
+1010,2026-12-16,10,-3.314871,114.592669,Bersantai,Berdiri,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,2,False,False
+1011,2026-12-16,10,-3.314871,114.592669,Bersantai,Berdiri,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,2,False,False
+1012,2026-12-16,10,-3.314824,114.592672,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1013,2026-12-16,10,-3.314723,114.592683,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1014,2026-12-16,10,-3.314723,114.592683,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1015,2026-12-16,10,-3.314677,114.592692,Ekonomi dan kuliner,Berjualan,Dewasa,2,Tepi jalan raya,Berawan,30.1,74,1,False,False
+1016,2026-12-16,10,-3.314501,114.592696,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False
+1017,2026-12-16,10,-3.314501,114.592696,Bergerak dan olahraga,Berjalan,Dewasa,2,Jalur pedestrian Siring,Berawan,30.1,74,2,False,False

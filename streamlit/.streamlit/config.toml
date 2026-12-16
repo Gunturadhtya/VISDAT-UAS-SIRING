@@ -1,0 +1,26 @@
+# Tema dashboard: putih, hitam, satu aksen oranye-merah (mengikuti desain referensi)
+[theme]
+base = "light"
+primaryColor = "#eb4a1e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f4f4"
+textColor = "#111111"
+linkColor = "#eb4a1e"
+borderColor = "#e2e2e2"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&display=swap"
+baseFontSize = 14
+baseRadius = "none"
+showWidgetBorder = true
+metricValueFontSize = "1.6rem"
+metricValueFontWeight = 700
+paddingTop = "0.75rem"
+paddingBottom = "0.5rem"
+chartCategoricalColors = ["#eb4a1e", "#257de0", "#00b894", "#f2a600", "#6a4ce2", "#ee7fac", "#008a17"]
+chartSequentialColors = ["#fff4ef", "#fcd9cc", "#f9bca6", "#f6a184", "#f07650", "#eb4a1e", "#c93d16", "#a03010", "#6e200a", "#3d1205"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
